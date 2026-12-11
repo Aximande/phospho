@@ -33,7 +33,7 @@
     "@radix-ui/react-toggle": "^1.0.3",
     "@radix-ui/react-toggle-group": "^1.0.4",
     "@radix-ui/react-tooltip": "^1.0.7",
-    "@sentry/nextjs": "^7.88.0",
+    "@sentry/nextjs": "^11.26.0",
     "@tanstack/react-table": "^8.9.7",
     "@types/node": "20.5.9",
     "@types/react": "18.2.21",
@@ -73,7 +73,7 @@
   },
   "devDependencies": {
     "encoding": "^0.1.13",
-    "eslint": "8.57.0",
-    "eslint-config-next": "14.1.4"
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.1"
   }
 }
